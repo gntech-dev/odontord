@@ -1,0 +1,24 @@
+name: 🐛 Reporte de error
+description: Algo no funciona como debería
+title: "[Bug] "
+labels: ["tipo: bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ **No incluyas datos reales de pacientes.** Para vulnerabilidades de seguridad usa SECURITY.md."
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducir
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamiento esperado vs. actual
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión / entorno

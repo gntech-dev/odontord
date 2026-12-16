@@ -1,0 +1,35 @@
+name: 🦷 Necesidad de consultorio
+description: Cuéntanos cómo trabajas o qué necesitas en tu consultorio (no hace falta ser técnico)
+title: "[Necesidad] "
+labels: ["tipo: discusión", "necesita-validación-clínica"]
+body:
+  - type: dropdown
+    id: rol
+    attributes:
+      label: ¿Cuál es tu rol?
+      options:
+        - Odontólogo/a
+        - Asistente dental
+        - Recepción / secretaria
+        - Administración / contabilidad
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: situacion
+    attributes:
+      label: ¿Cómo lo haces hoy?
+      description: Describe el proceso actual (papel, Excel, WhatsApp, otro software…)
+    validations:
+      required: true
+  - type: textarea
+    id: necesidad
+    attributes:
+      label: ¿Qué te gustaría que hiciera el sistema?
+    validations:
+      required: true
+  - type: input
+    id: tamano
+    attributes:
+      label: Tamaño del consultorio
+      placeholder: "Ej.: 2 doctores, 2 sillones, Santiago"

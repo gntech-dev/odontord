@@ -1,0 +1,28 @@
+name: ✨ Funcionalidad
+description: Proponer una nueva funcionalidad o mejora
+title: "[Feature] "
+labels: ["tipo: feature"]
+body:
+  - type: input
+    id: modulo
+    attributes:
+      label: Módulo
+      placeholder: "agenda, odontograma, facturación…"
+  - type: textarea
+    id: historia
+    attributes:
+      label: Historia de usuario
+      value: "Como **[rol]**, quiero **[acción]** para **[beneficio]**."
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      value: |
+        - [ ] 
+        - [ ] 
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas técnicas / referencias
